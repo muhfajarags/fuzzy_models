@@ -1,0 +1,6 @@
+requests
+geopandas
+pandas
+shapely
+elasticsearch==8.9.0
+gdown
