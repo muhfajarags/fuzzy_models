@@ -1,0 +1,7 @@
+cff-version: 1.2.0
+message: "If you use this package, please cite it as below."
+title: "fuzzy_models: Comprehensive Fuzzy Clustering Algorithms Toolkit"
+version: "0.1.0"
+authors: "Muhammad Fajar Agus Saputra"
+date-released: "2025-01-13"
+license: "MIT"

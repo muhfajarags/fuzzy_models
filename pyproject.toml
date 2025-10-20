@@ -1,0 +1,37 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "fuzzy_models"
+version = "0.1.0"
+description = "Comprehensive fuzzy clustering algorithms toolkit featuring PFCM, EKM, FCM, PCM, MEFC, and more advanced clustering methods"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Fajar", email = "muhfajarags@gmail.com" }]
+keywords = ["clustering", "fuzzy", "kmeans", "pfcm", "ekm", "fcm", "pcm", "mefc", "imbalanced", "possibilistic", "machine-learning", "unsupervised-learning"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Intended Audience :: Science/Research",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+    "Topic :: Scientific/Engineering :: Information Analysis"
+]
+
+dependencies = [
+    "numpy>=1.21",
+    "scikit-learn>=1.1"
+]
+
+[project.optional-dependencies]
+accel = ["numba>=0.57"]
+
+[project.urls]
+Homepage = "https://github.com/muhfajarags/fuzzy_models"
+Repository = "https://github.com/muhfajarags/fuzzy_models"
+Issues = "https://github.com/muhfajarags/fuzzy_models/issues"
+
+[tool.setuptools.packages.find]
+include = ["fuzzy_models"]
+exclude = ["tests*", "examples*"]
